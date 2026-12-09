@@ -1,0 +1,25 @@
+# NEVER commit live findings, captured traffic, tokens, or victim data
+findings/*.md
+!findings/findings-tracker.md
+!findings/TEMPLATE-finding.md
+
+# Recon output / captured requests
+recon/*.txt
+recon/output/
+*.burp
+*.har
+*.log
+
+# Secrets / creds
+*.env
+.env
+secrets*
+*credentials*
+*_token*
+cookies.txt
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+*.tmp
